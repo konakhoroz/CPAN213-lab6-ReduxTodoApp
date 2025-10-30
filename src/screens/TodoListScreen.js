@@ -16,7 +16,7 @@ const dispatch = useDispatch();
 const todos = useSelector(state => state.todos.items);
 const filter = useSelector(state => state.todos.filter);
 const [newTodoText, setNewTodoText] = useState('');
-// Filter todos based on current filter
+// Filter todos based on current filter.
 const filteredTodos = todos.filter(todo => {
 if (filter === 'active') return !todo.completed;
 if (filter === 'completed') return todo.completed;
